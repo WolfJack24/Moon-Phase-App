@@ -1,0 +1,101 @@
+<Window Title="Moon Phase App" Width="800" Height="500" Theme="RavenDark">
+	<HBox Spacing="0">
+		<!-- Sidebar -->
+		<Border Padding="16,24,16,20">
+			<VBox Spacing="10">
+				<Label Text="Some Text" TextSize="19"/>
+				<Spacer Height="16"/>
+				<Button Text="Generate Image" OnClicked="page:pages=0"/>
+				<Button Text="Settings" OnClicked="page:pages=1"/>
+				<Spacer Slot.Fill="1"/>
+				<Button Text="Help" OnClicked="sidebar.help"/>
+			</VBox>
+		</Border>
+		<!-- Pages -->
+		<Switcher Name="pages" Slot.Fill="1" Index="0">
+			<!-- Overview -->
+			<VBox Spacing="20" Slot.Padding="30">
+				<Image Name="genImage" Slot.Fill="1"/>
+				<Button Name="genButton" Text="Generate" OnClicked="image.generate"/>
+			</VBox>
+			<!-- Settings -->
+			<ScrollBox>
+				<VBox Spacing="20" Slot.Padding="30">
+					<!-- Format -->
+					<Border Padding="10">
+						<VBox Spacing="4">
+							<Label Text="Format" TextSize="16" TextAlign="Center"/>
+							<ComboBox Name="format" Selected="0" OnChanged="format.changed">
+								<Item Text="PNG"/>
+								<Item Text="SVG"/>
+							</ComboBox>
+						</VBox>
+					</Border>
+					<!-- Style -->
+					<Border Padding="10">
+						<VBox Spacing="4">
+							<Label Text="Style" TextSize="16" TextAlign="Center"/>
+							<VBox Spacing="2">
+								<Label Text="Moon Style"/>
+								<ComboBox Name="moonStyle" Selected="0" OnChanged="style.moonStyle">
+									<Item Text="Default"/>
+									<Item Text="Sketch"/>
+									<Item Text="Shaded"/>
+								</ComboBox>
+							</VBox>
+							<VBox Spacing="2">
+								<Label Text="Background Style"/>
+								<ComboBox Name="backgroundStyle" Selected="0" OnChanged="style.backgroundStyle">
+									<Item Text="Stars"/>
+									<Item Text="Solid"/>
+								</ComboBox>
+							</VBox>
+							<VBox Spacing="2">
+								<Label Text="Background Colour"/>
+								<TextInput Name="backgroundColour" Placeholder="Black" OnChanged="style.backgroundColour"/>
+								<Label Text="Heading Colour"/>
+								<TextInput Name="headingColour" Placeholder="White" OnChanged="style.headingColour"/>
+								<Label Text="Text Colour"/>
+								<TextInput Name="textColour" Placeholder="White" OnChanged="style.textColour"/>
+							</VBox>
+						</VBox>
+					</Border>
+					<!-- Observer -->
+					<Border Padding="10">
+						<VBox Spacing="4">
+							<Label Text="Observer" TextSize="16" TextAlign="Center"/>
+							<VBox Spacing="2">
+								<Label Text="Latitude"/>
+								<TextInput Name="latitude" Placeholder="6.56774" OnChanged="observer.latitude"/>
+								<Label Text="Longitude"/>
+								<TextInput Name="longitude" Placeholder="79.88956" OnChanged="observer.longitude"/>
+								<Label Text="Date"/>
+								<DatePicker Name="date" OnChanged="observer.date"/>
+							</VBox>
+						</VBox>
+					</Border>
+					<!-- View -->
+					<Border Padding="10">
+						<VBox Spacing="4">
+							<Label Text="View" TextSize="16" TextAlign="Center"/>
+							<VBox Spacing="2">
+								<Label Text="Type"/>
+								<ComboBox Name="type" Selected="0" OnChanged="observer.type">
+									<Item Text="Portrait-Simple"/>
+									<Item Text="Landscape-Simple"/>
+								</ComboBox>
+							</VBox>
+							<VBox Spacing="2">
+								<Label Text="Orientation"/>
+								<ComboBox Name="orientation" Selected="0" OnChanged="observer.orientation">
+									<Item Text="North-Up"/>
+									<Item Text="South-Up"/>
+								</ComboBox>
+							</VBox>
+						</VBox>
+					</Border>
+				</VBox>
+			</ScrollBox>
+		</Switcher>
+	</HBox>
+</Window>
