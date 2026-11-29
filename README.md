@@ -2,21 +2,26 @@
 
 A "simple" app to see Moon Phases
 
-> [!WARNING]
-> Not Fully Implemented, As the Python version
-
 ## Get-Started
 
-Tools
+Create an [Astronomy](https://astronomyapi.com) account, create a new application
 
-- Wails : v3.0.0-alpha.9
-- Go : go1.24.1 windows/amd64
+Setting a App name and give it a Origin. example: http://localhost:5000
 
-[[Wails V3-Alpha](https://v3alpha.wails.io/getting-started/installation/)]
+Create a ```.env``` file in the directory and put your App ID adn App Secret:
 
-```Powershell
-> go install -v github.com/wailsapp/wails/v3/cmd/wails3@latest
-> wails3 dev
-  # or
-> wails3 build
+```config
+APP_ID=******
+APP_SECRET=******
 ```
+
+> [!DANGER]
+> DON'T SHOW ANYONE!!
+
+In the terminal
+
+```powershell
+dotnet run
+```
+
+or open the solution file (.slnx)/project file (.csproj) and hit <kbd>F5</kbd>
