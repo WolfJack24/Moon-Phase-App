@@ -33,7 +33,7 @@
                 TextColour = "white",
                 Latitude = 6.56774,
                 Longitude = 79.88956,
-                Date = "2020-11-01",
+                Date = DateTime.Today.ToString("yyyy-MM-dd"),
                 Type = "portrait-simple",
                 Orientation = "south-up"
             };
