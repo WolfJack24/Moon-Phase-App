@@ -297,7 +297,7 @@ namespace MoonPhaseApp
                 throw new Exception("Failed to initialize Raven.");
             }
 
-            _context.window = R.Rwindow_create_from_xml_file("UI/main.xml");
+            _context.window = R.Rwindow_create_from_xml_file("UI/Main.xml");
             if (_context.window == R.R_INVALID_ID)
             {
                 R.Rshutdown();
