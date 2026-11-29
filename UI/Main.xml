@@ -1,4 +1,4 @@
-<Window Title="Moon Phase App" Width="800" Height="500" Theme="RavenDark">
+﻿<Window Title="Moon Phase App" Width="800" Height="500" Theme="RavenDark">
 	<HBox Spacing="0">
 		<!-- Sidebar -->
 		<Border Padding="16,24,16,20">
