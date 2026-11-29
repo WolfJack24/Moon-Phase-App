@@ -15,7 +15,7 @@ APP_ID=******
 APP_SECRET=******
 ```
 
-> [!DANGER]
+> [!CAUTION]
 > DON'T SHOW ANYONE!!
 
 In the terminal
