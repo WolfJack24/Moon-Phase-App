@@ -10,10 +10,14 @@
 	<ItemGroup>
 		<PackageReference Include="dotenv.net" Version="4.2.0" />
 		<PackageReference Include="Raven.Gui" Version="0.3.0" />
+		<PackageReference Include="System.Drawing.Common" Version="11.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
 		<None Update=".env">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="Assets\Icons\icon.ico">
 			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 		</None>
 		<None Update="UI\Main.xml">

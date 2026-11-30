@@ -304,6 +304,9 @@ namespace MoonPhaseApp
                 Environment.Exit(1);
             }
 
+            string iconPath = Path.GetFullPath(@"Assets/Icons/icon.ico");
+            WindowIcon.Set(_context.window, iconPath);
+
             _context.image = GetWidgetAndHandleError(_context.window, "genImage");
             _context.genButton = GetWidgetAndHandleError(_context.window, "genButton");
 
