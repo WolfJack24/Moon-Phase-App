@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="128"
-   height="128"
-   viewBox="0 0 128 128"
+   width="64"
+   height="64"
+   viewBox="0 0 64 64"
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
@@ -27,9 +27,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      inkscape:document-units="px"
-     inkscape:zoom="3.6528242"
-     inkscape:cx="42.296041"
-     inkscape:cy="81.717593"
+     inkscape:zoom="5.1658735"
+     inkscape:cx="55.653705"
+     inkscape:cy="53.524346"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="-8"
@@ -76,7 +76,7 @@
        id="g6"
        clip-path="url(#clipPath6)"
        inkscape:label="Final Moon"
-       transform="matrix(5.173913,0,0,5.173913,-24.585912,-14.316895)">
+       transform="matrix(2.3913043,0,0,2.3913043,-8.9430687,-4.1968841)">
       <g
          inkscape:label="Clip"
          id="g5">
