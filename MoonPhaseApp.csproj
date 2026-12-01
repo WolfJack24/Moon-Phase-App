@@ -19,6 +19,12 @@
 		<None Update="Assets\Icons\icon.ico">
 			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 		</None>
+		<None Update="Assets\Themes\Lunar Light.xml">
+		  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="Assets\Themes\Lunar.xml">
+		  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
 		<None Update="UI\Main.xml">
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>

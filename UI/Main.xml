@@ -1,13 +1,16 @@
-﻿<Window Title="Moon Phase App" Width="800" Height="500" Theme="RavenDark">
+<Window Title="Moon Phase App" Width="800" Height="500">
 	<HBox Spacing="0">
 		<!-- Sidebar -->
 		<Border Padding="16,24,16,20">
 			<VBox Spacing="10">
-				<Label Text="Some Text" TextSize="19"/>
-				<Spacer Height="16"/>
+				<Spacer Height="5"/>
 				<Button Text="Generate Image" OnClicked="page:pages=0"/>
 				<Button Text="Settings" OnClicked="page:pages=1"/>
 				<Spacer Slot.Fill="1"/>
+				<ComboBox Name="theme" Selected="0" OnChanged="theme.changed">
+					<Item Text="Lunar"/>
+					<Item Text="Lunar Light"/>
+				</ComboBox>
 				<Button Text="Help" OnClicked="sidebar.help"/>
 			</VBox>
 		</Border>

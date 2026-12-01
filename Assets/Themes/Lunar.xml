@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made with the Raven theme editor. See docs/THEMES.md -->
+<Theme Name="Lunar" Look="RavenDark" Accent="#AAB4C2">
+  <Colors
+    Window="#101318" Panel="#252A32" Border="#626B78"
+    Separator="#454D59" Text="#EFF0F4" TextDisabled="#7D8591"
+    TextPlaceholder="#A8B0BC" Accent="#AAB4C2" AccentHovered="#C4CCD6"
+    AccentPressed="#8793A3" AccentText="#101318" Focus="#AAB4C2"
+    Control="#343B46" ControlHovered="#454F5D" ControlPressed="#29313C"
+    ControlBorder="#626B78" Input="#252A32" Track="#343B46"
+    Handle="#AAB4C2" HandleHovered="#C4CCD6" Selection="#596778"
+    Header="#1A1F27" HeaderHovered="#343B46" Popup="#252A32"
+    PopupBorder="#626B78" Tooltip="#343B46" TooltipText="#E6E8ED"
+  />
+  <Metrics
+    FontSize="14" CornerRadius="7" BorderWidth="1"
+    PopupRadius="7" ControlHeight="34" PaddingX="10"
+    PaddingY="7" Spacing="8" RowHeight="32"
+    ScrollbarSize="10"
+  />
+  <Style Widget="Button" Control="#AAB4C2" ControlHovered="#C4CCD6" ControlPressed="#8793A3" Text="#101318"/>
+  <Style Widget="ComboBox" Control="#343B46" ControlHovered="#454F5D" ControlPressed="#29313C" ControlBorder="#626B78" Text="#E6E8ED"/>
+  <Style Widget="Label" Text="#EFF0F4"/>
+  <Style Widget="Border" Border="#626B78"/>
+</Theme>

@@ -9,6 +9,7 @@ namespace MoonPhaseApp
         public Settings settings = new();
 
         public uint window;
+        public uint theme;
 
         public uint image;
         public uint genButton;
@@ -163,6 +164,18 @@ namespace MoonPhaseApp
                 _ = GenerateImageAsync();
             }, 0);
 
+            R.Raction_bind("theme.changed", (_, _, _) =>
+            {
+                string[] options = ["Lunar", "Lunar Light"];
+
+                int index = R.Rcombo_box_get_selected(context.theme);
+
+                if (index >= 0 && index < options.Length)
+                {
+                    _ = R.Rtheme_use(options[index]);
+                }
+            }, 0);
+
             R.Raction_bind("sidebar.help", (_, _, _) =>
             {
                 string message = "For the Background Colour, Heading Colour, and Text Colour fields," +
@@ -297,6 +310,11 @@ namespace MoonPhaseApp
                 throw new Exception("Failed to initialize Raven.");
             }
 
+            string themesFolder = Path.GetFullPath(@"Assets/Themes");
+            R.Rtheme_load(Path.Combine(themesFolder, "Lunar.xml"));
+            R.Rtheme_load(Path.Combine(themesFolder, "Lunar Light.xml"));
+            _ = R.Rtheme_use("Lunar");
+
             _context.window = R.Rwindow_create_from_xml_file("UI/Main.xml");
             if (_context.window == R.R_INVALID_ID)
             {
@@ -306,6 +324,8 @@ namespace MoonPhaseApp
 
             string iconPath = Path.GetFullPath(@"Assets/Icons/icon.ico");
             WindowIcon.Set(_context.window, iconPath);
+
+            _context.theme = GetWidgetAndHandleError(_context.window, "theme");
 
             _context.image = GetWidgetAndHandleError(_context.window, "genImage");
             _context.genButton = GetWidgetAndHandleError(_context.window, "genButton");
@@ -332,9 +352,8 @@ namespace MoonPhaseApp
         public int Run()
         {
             while (R.Rwait_frame(-1.0) != 0) { }
-            var exitCode = R.Rget_exit_code();
             R.Rshutdown();
-            return exitCode;
+            return R.Rget_exit_code();
         }
     }
 }
