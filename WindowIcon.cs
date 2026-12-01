@@ -12,7 +12,8 @@ namespace MoonPhaseApp
     {
         public static void Set(uint window, string iconPath)
         {
-            using var icon = new Icon(iconPath, 32, 32);
+            using var img = Image.FromFile(iconPath);
+            using var icon = new Icon(iconPath, img.Width, img.Height);
             using var bitmap = icon.ToBitmap();
 
             var rect = new Rectangle(0, 0, bitmap.Width, bitmap.Height);
