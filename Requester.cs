@@ -1,13 +1,7 @@
-﻿using dotenv.net;
-using System;
-using System.Net.Http;
-using System.Net.Http.Headers;
+﻿using System.Net.Http.Headers;
 using System.Net.Http.Json;
-using System.Runtime.CompilerServices;
-using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Text.Json;
-using System.Threading.Tasks;
 
 namespace MoonPhaseApp
 {
@@ -48,12 +42,11 @@ namespace MoonPhaseApp
 
         public readonly HttpClient client = new();
 
-        readonly string appID = string.Empty;
-        readonly string appSecret = string.Empty;
+        private readonly string appID = string.Empty;
+        private readonly string appSecret = string.Empty;
+        private readonly string _authString = string.Empty;
 
-        readonly string _authString = string.Empty;
-
-        private Settings _settings;
+        private readonly Settings _settings;
         private MoonPayload _payload;
 
         public Requester(Settings settings, IDictionary<string, string> envVar)
